@@ -437,7 +437,7 @@ bind(
   "SUPER",
   "SPACE",
   exec_cmd(
-    "pkill rofi || true; $HOME/.config/hypr/scripts/RofiFocusedWallpaperLink.sh >/dev/null 2>&1 || true; rofi -show drun -modi drun,filebrowser,run,window -config $HOME/.config/hypr/rofi/config.rasi"
+    "pkill rofi || true; $HOME/.config/hypr/scripts/RofiFocusedWallpaperLink.sh >/dev/null 2>&1 || true; rofi -show drun -modi drun,filebrowser,run,window -config $HOME/.config/rofi/config.rasi"
   ),
   { description = "app launcher" }
 )
@@ -471,7 +471,7 @@ bind(
   "SUPER CTRL",
   "S",
   exec_cmd(
-    "$HOME/.config/hypr/scripts/RofiFocusedWallpaperLink.sh >/dev/null 2>&1 || true; rofi -show window -config $HOME/.config/hypr/rofi/config.rasi"
+    "$HOME/.config/hypr/scripts/RofiFocusedWallpaperLink.sh >/dev/null 2>&1 || true; rofi -show window -config $HOME/.config/rofi/config.rasi"
   ),
   { description = "window switcher" }
 )
