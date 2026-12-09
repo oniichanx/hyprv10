@@ -1,3 +1,12 @@
+#!/usr/bin/env bash
+# ==================================================
+#  oniichanx (2026)
+#  Project URL: https://github.com/oniichanx
+#  License: GNU GPLv3
+#  SPDX-License-Identifier: GPL-3.0-or-later
+# ==================================================
+# Launcher for the Waybar modules (file manager, terminal, btop, nvtop, nmtui).
+
 config_home="${XDG_CONFIG_HOME:-$HOME/.config}"
 hypr_dir="$config_home/hypr"
 scripts_dir="$hypr_dir/scripts"

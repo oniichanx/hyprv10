@@ -1,3 +1,12 @@
+#!/usr/bin/env bash
+# ==================================================
+#  oniichanx (2026)
+#  Project URL: https://github.com/oniichanx
+#  License: GNU GPLv3
+#  SPDX-License-Identifier: GPL-3.0-or-later
+# ==================================================
+# Scripts for refreshing ags, waybar, rofi, swaync, wallust
+
 SCRIPTSDIR=${XDG_CONFIG_HOME:-$HOME/.config}/hypr/scripts
 QS_TEXTINPUT_LOG_RULE="qt.qpa.wayland.textinput.warning=false"
 

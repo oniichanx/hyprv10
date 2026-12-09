@@ -33,7 +33,7 @@ oniichanx_waybar_config() {
   else printf '%s\n' "$fallback_dir/config"; fi
 }
 
-WAYBAR_CONFIG_ARG="$(v "$WAYBAR_DIR")"
+WAYBAR_CONFIG_ARG="$(oniichanx_waybar_config "$WAYBAR_DIR")"
 WAYBAR_STYLE_ARG="$WAYBAR_DIR/style.css"
 # How long a start holds the lock after process detection to allow GTK/socket
 # initialization before external reloads are permitted.

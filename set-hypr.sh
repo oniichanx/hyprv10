@@ -32,7 +32,7 @@ ask_yn() {
         case "$answer" in
             [Yy]) echo "y"; return ;;
             [Nn]) echo "n"; return ;;
-            *) echo -e "${WARN} Please enter Y or N only." ;;
+            *) echo -e "${WARN} Please enter Y or N only." >&2 ;;
         esac
     done
 }
@@ -147,7 +147,8 @@ echo -e "${NOTE} HyprV4 Installation Script - Updated 2026"
 prep_stage=(
     qt5-wayland qt5ct qt6-wayland qt6ct qt5-svg qt5-quickcontrols2 qt5-graphicaleffects
     gtk3 polkit polkit-gnome pipewire wireplumber jq wl-clipboard cliphist
-    python-requests python-pyquery pacman-contrib
+    python-requests python-pyquery pacman-contrib libnotify xdg-user-dirs
+    xdg-desktop-portal-gtk playerctl socat inotify-tools ffmpeg
 )
 
 nvidia_stage=(
@@ -364,7 +365,7 @@ if [[ $CFG == "y" ]]; then
 
     # [kitty] ln: kitty.conf (live-update) / cp: themes (static)
     ln -sf ~/.config/HyprV/kitty/kitty.conf ~/.config/kitty/kitty.conf 2>/dev/null || true
-    cp -r ~/.config/HyprV/kitty/kitty-themes/ ~/.config/kitty/kitty-themes 2>/dev/null || true
+    cp -r ~/.config/HyprV/hypr/UserConfigs/kitty-themes/ ~/.config/kitty/kitty-themes 2>/dev/null || true
 
     # [swaync] ln: config.json, style.css, icons/, images/ — restart: swaync -R && swaync
     ln -sf ~/.config/HyprV/swaync/config.json ~/.config/swaync/config.json 2>/dev/null || true
@@ -401,7 +402,7 @@ if [[ $CFG == "y" ]]; then
     if [[ "$ISNVIDIA" == true ]]; then
         # เพิ่มใน hyprland.lua
         if [[ -f ~/.config/hypr/hyprland.lua ]]; then
-            if ! grep -qF "env_nvidia.lua" ~/.config/hypr/hyprland.lua; then
+            if ! grep -qF 'load_module("env_nvidia.lua")' ~/.config/hypr/hyprland.lua; then
                 printf '\nload_module("env_nvidia")\n' >> ~/.config/hypr/hyprland.lua
             fi
         fi

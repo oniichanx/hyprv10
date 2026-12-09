@@ -1,4 +1,10 @@
-# /* ---- 💫 https://github.com/oniichanx 💫 ---- */  ##
+#!/usr/bin/env bash
+# ==================================================
+#  oniichanx (2026)
+#  Project URL: https://github.com/oniichanx
+#  License: GNU GPLv3
+#  SPDX-License-Identifier: GPL-3.0-or-later
+# ==================================================
 # For Searching via web browsers
 
 # Define the path to the config files

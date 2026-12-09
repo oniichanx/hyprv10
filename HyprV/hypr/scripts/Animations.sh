@@ -1,3 +1,12 @@
+#!/usr/bin/env bash
+# ==================================================
+#  oniichanx (2026)
+#  Project URL: https://github.com/oniichanx
+#  License: GNU GPLv3
+#  SPDX-License-Identifier: GPL-3.0-or-later
+# ==================================================
+# For applying Animations from different users
+
 # Check if rofi is already running
 if pidof rofi > /dev/null; then
   pkill rofi
@@ -14,7 +23,7 @@ animation_ext="lua"
 target_animation_file="$UserConfigs/user_animations.lua"
 current_animation_file="$UserConfigs/.current_animation"
 msg='❗NOTE:❗ This will copy animations into user_animations.lua'
-MARKER="👉
+MARKER="👉"
 
 # list of animation files, sorted alphabetically with numbers first
 animations_list=$(find -L "$animations_dir" -maxdepth 1 -type f -name "*.${animation_ext}" | sed 's/.*\///' | sed "s/\.${animation_ext}$//" | sort -V)

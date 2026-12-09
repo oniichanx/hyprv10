@@ -32,7 +32,7 @@ local startup_commands = {
   scriptsDir .. "/GhosttyThemeGuard.sh",
   scriptsDir .. "/WallpaperDaemon.sh",
   scriptsDir .. "/WaybarStartup.sh",
-  "$HOME/.config/hypr/initial-boot.sh",
+  "$HOME/.config/hypr/startup.sh",
   "dbus-update-activation-environment --systemd WAYLAND_DISPLAY HYPRLAND_INSTANCE_SIGNATURE XDG_CURRENT_DESKTOP WEATHER_UNITS KITTY_CONFIG_DIRECTORY",
   "systemctl --user import-environment WAYLAND_DISPLAY HYPRLAND_INSTANCE_SIGNATURE XDG_CURRENT_DESKTOP WEATHER_UNITS KITTY_CONFIG_DIRECTORY",
   scriptsDir .. "/Polkit.sh",
