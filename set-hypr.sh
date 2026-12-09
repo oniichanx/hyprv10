@@ -395,6 +395,7 @@ if [[ $CFG == "y" ]]; then
     # [wallust] ln: waybar/wallust (color template) + ~/.config/wallust (config หลัก) — fix: wallust run ~/Pictures/<img>
     ln -sf ~/.config/HyprV/waybar/wallust ~/.config/waybar/wallust 2>/dev/null || true
     ln -sf ~/.config/HyprV/wallust ~/.config/wallust 2>/dev/null || true
+    cp -r ~/.config/HyprV/wallust ~/.config/hypr/ 2>/dev/null || true
 
     # [waybar style folder] ln: style/ ทั้งโฟลเดอร์ — ต้องมีก่อนเพราะ style.css ชี้ไฟล์ข้างใน
     ln -sf ~/.config/HyprV/waybar/style ~/.config/waybar/style 2>/dev/null || true
